@@ -2,12 +2,12 @@ body {
     font-family: Verdana, Geneva, sans-serif;
     font-size: 100%;
     margin: 0;
-    background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
+    background: -moz-linear-gradient(top, #ffa853 0%, #fdf9bd 2%);
     background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
-    background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -o-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -ms-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
+    background: -webkit-linear-gradient(top, #ffa853 0%,#fdf9bd 2%);
+    background: -o-linear-gradient(top, #ffa853 0%,#fdf9bd 2%);
+    background: -ms-linear-gradient(top, #ffa853 0%,#fdf9bd 2%);
+    background: linear-gradient(top, #ffa853 0%,#fdf9bd 2%);
     filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
     background-repeat: repeat-x;
     background-color: #fdf9bd;
@@ -22,42 +22,43 @@ a:link { color: #C00; }
 a:visited { color: #921A66; }
 a:focus { color: #921A66; }
 a:hover { color: #921A66; }
-a:active { color:#F00; }
+a:active { color: #F00; }
 
 #intro {
     text-align: center;
-    margin-top: 2em; /* NUEVO */
-    margin-bottom: 1em; /* NUEVO */
+    margin-top: 2em;
+    margin-bottom: 1em;
 }
 #intro h1 {
-    margin-bottom: 0; /* NUEVO */
+    margin-bottom: 0;
 }
 #intro h2 {
     font-size: 1.2em;
     text-transform: uppercase;
     letter-spacing: .2em;
     color: #f26521;
-    margin-top: -10px; /* NUEVO */
+    margin-top: -10px;
 }
 #intro p {
     font-family: Georgia, "Times New Roman", Times, serif;
     font-style: italic;
-    margin: 1em; /* NUEVO */
+    margin: 1em;
 }
 
 #nav { background-color: #751c54; }
-#nav ul { list-style:none; } 
+#nav ul { list-style: none; }
 #nav ul li { font-weight: normal; text-transform: uppercase; }
 #nav ul a:link { color: #fff; }
 #nav ul a:visited { color: #fff; }
-#nav ul a:focus { color:#FC6 }
+#nav ul a:focus { color: #FC6; }
 #nav ul a:hover { color: #fc6; }
-#nav ul a:active { color:#F00; }
+#nav ul a:active { color: #F00; }
 
 #products {
     background-color: #FFF;
     line-height: 1.5em;
     padding: 1em;
+    margin: 1em; /* NUEVO */
     border: 4px double #FFBC53;
 }
 #products h2 { font-size: 1.2em; color: #ac267b; text-align: center; text-transform: uppercase; }
@@ -82,4 +83,4 @@ a:active { color:#F00; }
 #testimonials h2 { font-size: 1em; text-transform: uppercase; color: #F26521; letter-spacing: 3px; }
 
 em { color: #F26521; }
-p#copyright { color:#663333; font-size: .8em; text-align: center; }
+p#copyright { color: #663333; font-size: .8em; text-align: center; }
