@@ -1,7 +1,6 @@
 body {
     font-family: Verdana, Geneva, sans-serif;
     font-size: 100%;
-
     background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
     background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
     background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
@@ -36,7 +35,7 @@ a:active { color:#F00; }
     background-color: #FFF;
     line-height: 1.5em;
     padding: 1em;
-    border: 4px double #FFBC53; /* NUEVO */
+    border: 4px double #FFBC53;
 }
 #products h2 { font-size: 1.2em; color: #ac267b; text-align: center; text-transform: uppercase; }
 #products h3 { font-size: 1em; text-transform: uppercase; color: #F26521; }
@@ -48,6 +47,7 @@ a:active { color:#F00; }
     color: #633;
     padding: 1em;
     padding-left: 55px;
+    border-radius: 20px; /* NUEVO */
 }
 #testimonials h2 { font-size: 1em; text-transform: uppercase; color: #F26521; letter-spacing: 3px; }
 
