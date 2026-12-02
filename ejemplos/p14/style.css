@@ -14,7 +14,8 @@ body {
 
 a {
     text-decoration: none;
-    border-bottom: 1px dotted #C00; /* NUEVO */
+    border-bottom: 1px dotted #C00;
+    padding-bottom: 0.1em; /* NUEVO */
 }
 a:link { color: #C00; }
 a:visited { color: #921A66; }
