@@ -1,6 +1,7 @@
 body {
     font-family: Verdana, Geneva, sans-serif;
     font-size: 100%;
+    margin: 0; /* NUEVO */
     background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
     background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
     background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
@@ -15,7 +16,7 @@ body {
 a {
     text-decoration: none;
     border-bottom: 1px dotted #C00;
-    padding-bottom: 0.1em; /* NUEVO */
+    padding-bottom: 0.1em;
 }
 a:link { color: #C00; }
 a:visited { color: #921A66; }
