@@ -8,14 +8,15 @@
     body {
       font-family: Georgia, serif; font-size: 100%; line-height: 175%; margin: 0 15% 0;
       color: #333;
-      /* PROPIEDAD DE ATAJO (Ejercicio 5) */
       background: hsl(180, 60%, 83%) url(images/blackgoose.png) center top no-repeat fixed;
     }
     #header {
       margin-top: 0; padding: 3em 1em 2em 1em; text-align: center;
-      background-image: url(images/purpledot.gif);
-      background-repeat: repeat-x;
-      background-position: center top;
+      /* MÚLTIPLES IMÁGENES DE FONDO (Ejercicio 6) */
+      background: 
+        url(images/purpledot.gif) left top repeat-y, 
+        url(images/purpledot.gif) right top repeat-y, 
+        url(images/gooseshadow.png) 90% bottom no-repeat;
     }
     a { text-decoration: none; color: #939; }
     h1 { font: bold 1.5em Georgia, serif; text-shadow: .1em .1em .2em gray; color: #daa520; }
