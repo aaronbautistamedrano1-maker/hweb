@@ -38,7 +38,14 @@ a:active { color:#F00; }
     border: 4px double #FFBC53;
 }
 #products h2 { font-size: 1.2em; color: #ac267b; text-align: center; text-transform: uppercase; }
-#products h3 { font-size: 1em; text-transform: uppercase; color: #F26521; }
+#products h3 {
+    font-size: 1em;
+    text-transform: uppercase;
+    color: #F26521;
+    border-top: 1px solid #F26521; /* NUEVO */
+    border-left: 3px solid #F26521; /* NUEVO */
+    padding-left: 1em; /* NUEVO */
+}
 
 #testimonials {
     background: #FFBC53 url(images/ex-circle-corner.gif) no-repeat left top;
@@ -47,7 +54,7 @@ a:active { color:#F00; }
     color: #633;
     padding: 1em;
     padding-left: 55px;
-    border-radius: 20px; /* NUEVO */
+    border-radius: 20px;
 }
 #testimonials h2 { font-size: 1em; text-transform: uppercase; color: #F26521; letter-spacing: 3px; }
 
