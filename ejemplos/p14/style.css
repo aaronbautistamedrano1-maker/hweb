@@ -1,7 +1,7 @@
 body {
     font-family: Verdana, Geneva, sans-serif;
     font-size: 100%;
-    margin: 0; /* NUEVO */
+    margin: 0;
     background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
     background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
     background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
@@ -24,9 +24,26 @@ a:focus { color: #921A66; }
 a:hover { color: #921A66; }
 a:active { color:#F00; }
 
-#intro { text-align: center; }
-#intro h2 { font-size: 1.2em; text-transform: uppercase; letter-spacing: .2em; color: #f26521; }
-#intro p { font-family: Georgia, "Times New Roman", Times, serif; font-style: italic; }
+#intro {
+    text-align: center;
+    margin-top: 2em; /* NUEVO */
+    margin-bottom: 1em; /* NUEVO */
+}
+#intro h1 {
+    margin-bottom: 0; /* NUEVO */
+}
+#intro h2 {
+    font-size: 1.2em;
+    text-transform: uppercase;
+    letter-spacing: .2em;
+    color: #f26521;
+    margin-top: -10px; /* NUEVO */
+}
+#intro p {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-style: italic;
+    margin: 1em; /* NUEVO */
+}
 
 #nav { background-color: #751c54; }
 #nav ul { list-style:none; } 
