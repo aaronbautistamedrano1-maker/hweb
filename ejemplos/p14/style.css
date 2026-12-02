@@ -12,6 +12,9 @@ body {
     background-color: #fdf9bd;
 }
 
+a {
+    text-decoration: none; /* NUEVO */
+}
 a:link { color: #C00; }
 a:visited { color: #921A66; }
 a:focus { color: #921A66; }
@@ -42,9 +45,9 @@ a:active { color:#F00; }
     font-size: 1em;
     text-transform: uppercase;
     color: #F26521;
-    border-top: 1px solid #F26521; /* NUEVO */
-    border-left: 3px solid #F26521; /* NUEVO */
-    padding-left: 1em; /* NUEVO */
+    border-top: 1px solid #F26521;
+    border-left: 3px solid #F26521;
+    padding-left: 1em;
 }
 
 #testimonials {
