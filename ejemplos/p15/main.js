@@ -1,12 +1,11 @@
 var form = document.getElementById('formulario');
-var mensaje3 = '';
+var mensaje4 = '';
 
-function validar_telefono() {
-    let entrada = document.getElementById("telefono").value;
+function validar_razon() {
+    let entrada = document.getElementById("razon").value;
     let sinErrores = true;
-    let regexTel = /^[0-9]{10}$/;
-    if (entrada.trim() === "" || !regexTel.test(entrada)) {
-        mensaje3 = "El teléfono no puede estar vacío y debe tener exactamente 10 dígitos.";
+    if (entrada.length > 250) {
+        mensaje4 = "La historia no puede tener más de 250 caracteres.";
         sinErrores = false;
     }
     return sinErrores;
@@ -25,8 +24,8 @@ form.addEventListener('submit', function(event) {
     }
     divErrores.innerHTML = "";
 
-    if (!validar_telefono()) {
-        divErrores.innerHTML += '<p>' + mensaje3 + '</p>';
+    if (!validar_razon()) {
+        divErrores.innerHTML += '<p>' + mensaje4 + '</p>';
         hayErrores = true;
     }
 
