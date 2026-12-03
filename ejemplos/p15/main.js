@@ -1,11 +1,11 @@
 var form = document.getElementById('formulario');
-var mensaje1 = '';
+var mensaje2 = '';
 
-function validar_nombre() {
-    let entrada = document.getElementById("nombre").value;
+function validar_email() {
+    let entrada = document.getElementById("email").value;
     let sinErrores = true;
-    if (entrada.trim() === "" || entrada.length > 100) {
-        mensaje1 = "El campo de nombre no puede estar vacío y debe tener máximo 100 caracteres.";
+    if (entrada.trim() === "" || entrada.length > 50) {
+        mensaje2 = "El correo no puede estar vacío y debe tener máximo 50 caracteres.";
         sinErrores = false;
     }
     return sinErrores;
@@ -24,8 +24,8 @@ form.addEventListener('submit', function(event) {
     }
     divErrores.innerHTML = "";
 
-    if (!validar_nombre()) {
-        divErrores.innerHTML += '<p>' + mensaje1 + '</p>';
+    if (!validar_email()) {
+        divErrores.innerHTML += '<p>' + mensaje2 + '</p>';
         hayErrores = true;
     }
 
