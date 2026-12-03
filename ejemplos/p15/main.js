@@ -1,11 +1,11 @@
 var form = document.getElementById('formulario');
-var mensaje4 = '';
+var mensaje5 = '';
 
-function validar_razon() {
-    let entrada = document.getElementById("razon").value;
+function validar_color() {
+    let seleccionado = document.querySelector('input[name="color"]:checked');
     let sinErrores = true;
-    if (entrada.length > 250) {
-        mensaje4 = "La historia no puede tener más de 250 caracteres.";
+    if (!seleccionado) {
+        mensaje5 = "Debes seleccionar un color.";
         sinErrores = false;
     }
     return sinErrores;
@@ -24,8 +24,8 @@ form.addEventListener('submit', function(event) {
     }
     divErrores.innerHTML = "";
 
-    if (!validar_razon()) {
-        divErrores.innerHTML += '<p>' + mensaje4 + '</p>';
+    if (!validar_color()) {
+        divErrores.innerHTML += '<p>' + mensaje5 + '</p>';
         hayErrores = true;
     }
 
