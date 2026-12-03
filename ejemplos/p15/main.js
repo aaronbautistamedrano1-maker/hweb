@@ -1,11 +1,11 @@
 var form = document.getElementById('formulario');
-var mensaje5 = '';
+var mensaje6 = '';
 
-function validar_color() {
-    let seleccionado = document.querySelector('input[name="color"]:checked');
+function validar_caracteristicas() {
+    let seleccionados = document.querySelectorAll('input[name="features[]"]:checked');
     let sinErrores = true;
-    if (!seleccionado) {
-        mensaje5 = "Debes seleccionar un color.";
+    if (seleccionados.length === 0) {
+        mensaje6 = "Debes seleccionar al menos una característica.";
         sinErrores = false;
     }
     return sinErrores;
@@ -24,8 +24,8 @@ form.addEventListener('submit', function(event) {
     }
     divErrores.innerHTML = "";
 
-    if (!validar_color()) {
-        divErrores.innerHTML += '<p>' + mensaje5 + '</p>';
+    if (!validar_caracteristicas()) {
+        divErrores.innerHTML += '<p>' + mensaje6 + '</p>';
         hayErrores = true;
     }
 
