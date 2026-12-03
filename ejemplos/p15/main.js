@@ -1,11 +1,11 @@
 var form = document.getElementById('formulario');
-var mensaje6 = '';
+var mensaje7 = '';
 
-function validar_caracteristicas() {
-    let seleccionados = document.querySelectorAll('input[name="features[]"]:checked');
+function validar_talla() {
+    let entrada = document.getElementById("talla").value;
     let sinErrores = true;
-    if (seleccionados.length === 0) {
-        mensaje6 = "Debes seleccionar al menos una característica.";
+    if (entrada === "") {
+        mensaje7 = "Debes seleccionar una talla.";
         sinErrores = false;
     }
     return sinErrores;
@@ -24,8 +24,8 @@ form.addEventListener('submit', function(event) {
     }
     divErrores.innerHTML = "";
 
-    if (!validar_caracteristicas()) {
-        divErrores.innerHTML += '<p>' + mensaje6 + '</p>';
+    if (!validar_talla()) {
+        divErrores.innerHTML += '<p>' + mensaje7 + '</p>';
         hayErrores = true;
     }
 
