@@ -1,11 +1,12 @@
 var form = document.getElementById('formulario');
-var mensaje2 = '';
+var mensaje3 = '';
 
-function validar_email() {
-    let entrada = document.getElementById("email").value;
+function validar_telefono() {
+    let entrada = document.getElementById("telefono").value;
     let sinErrores = true;
-    if (entrada.trim() === "" || entrada.length > 50) {
-        mensaje2 = "El correo no puede estar vacío y debe tener máximo 50 caracteres.";
+    let regexTel = /^[0-9]{10}$/;
+    if (entrada.trim() === "" || !regexTel.test(entrada)) {
+        mensaje3 = "El teléfono no puede estar vacío y debe tener exactamente 10 dígitos.";
         sinErrores = false;
     }
     return sinErrores;
@@ -24,8 +25,8 @@ form.addEventListener('submit', function(event) {
     }
     divErrores.innerHTML = "";
 
-    if (!validar_email()) {
-        divErrores.innerHTML += '<p>' + mensaje2 + '</p>';
+    if (!validar_telefono()) {
+        divErrores.innerHTML += '<p>' + mensaje3 + '</p>';
         hayErrores = true;
     }
 
